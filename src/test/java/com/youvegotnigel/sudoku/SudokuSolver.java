@@ -2,7 +2,7 @@ package com.youvegotnigel.sudoku;
 
 public class SudokuSolver {
 
-    protected static final int GRID_SIZE = 9;
+    protected static final int GRID_SIZE = 6;
 
     public static void printBoard(int[][] board){
         for(int row=0; row<GRID_SIZE; row++){
